@@ -1,0 +1,2 @@
+# React migration
+The root static site remains the production GitHub Pages entry point. The new source lives in next/. Run npm install and npm run build to produce dist/ with base /Universal-go/. Do not replace production until parity and browser tests pass. Preserve universal2026, universalGoPrefs, magicQuestV2 and existing URLs. Current scaffold is not feature complete: live waits, filters, ride drawer, magic quest, image assets, theme and deployment verification remain.
